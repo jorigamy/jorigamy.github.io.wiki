@@ -1,0 +1,1 @@
+Jorigamy is created by [Antonio Trento](https://linkedin.com/in/antoniotrento) and written for support [CharityConio](https://charityconio.github.io), please donate some coin [here](https://charityconio.github.io) to support our cause, **and transforming the world into a sustainable reality for everyone**.
