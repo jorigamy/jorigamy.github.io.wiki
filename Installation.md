@@ -41,3 +41,6 @@ Another deploy guide for netlify https://www.netlify.com/blog/2015/10/28/a-step-
 # Host on Site Leaf
 
 To set it up to works well with https://manage.siteleaf.com/ read this guide
+
+[![Previsious](https://img.shields.io/badge/Previsious-%3C%20Page-brightgreen.svg?style=flat-square)](https://github.com/jorigamy/jorigamy.github.io/wiki/Get-Started)
+[![Next](https://img.shields.io/badge/Next-Page%20%3E-brightgreen.svg?style=flat-square)](https://github.com/jorigamy/jorigamy.github.io/wiki/Usage)
