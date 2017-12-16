@@ -28,4 +28,3 @@ custom-head: <meta name="theme-color" content="#0067F4" /> <!-- Load custom html
 You do not have to load all the fields in the layout, the fields that you leave empty will not be loaded by the template.
 
 [![Previsious](https://img.shields.io/badge/Previsious-%3C%20Page-brightgreen.svg?style=flat-square)](https://github.com/jorigamy/jorigamy.github.io/wiki/Installation)
-# [![Next](https://img.shields.io/badge/Next-Page%20%3E-brightgreen.svg?style=flat-square)](https://github.com/jorigamy/jorigamy.github.io/wiki/Installation)
