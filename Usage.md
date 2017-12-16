@@ -5,7 +5,7 @@ To configure jekyll open the [`_config.yml`](https://github.com/jorigamy/jorigam
 
 ## Posting
 
-To learn how to use jekyll please (read this post)[https://jekyllrb.com/docs/posts/] that explane how to create a new post and how to set your own variables.
+To learn how to use jekyll please [read this post](https://jekyllrb.com/docs/posts/) that explane how to create a new post and how to set your own variables.
 
 Jorigamy basic layout:
 
