@@ -1,4 +1,4 @@
-##  Configuration
+## Configuration
 
 To configure jekyll open the [`_config.yml`](https://github.com/jorigamy/jorigamy.github.io/blob/master/_config.yml) file and then read the comment added into
 
