@@ -27,7 +27,9 @@ Now Cloud Cannon will process your repository and upload files to the cloud. Aft
 # Host on Netlify
 
 Netlify is the easyest way to serve Jorigamy, you can click this button: 
+
 [![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/jorigamy/jorigamy.github.io) 
+
 and after the registration to netlify with your github account, the system will create a new repository in your github account where will be hosted the Jekyll site.
 
 Next you will be asked to add your domain or change the free domain that Netlify provides.
