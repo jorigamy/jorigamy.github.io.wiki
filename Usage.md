@@ -11,8 +11,7 @@ Jorigamy basic layout:
 
 ```
 ---
-layout: index # the type of layout
-group: "navigation" # if the page/post will be display in the top menu
+layout: post # the type of layout
 title: Home # Title, post/page
 tagline: The awesome description
 css: # load custom css from folder /assets/css/
