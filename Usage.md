@@ -11,15 +11,20 @@ Jorigamy basic layout:
 
 ```
 ---
-layout: post # the type of layout
-title: Home # Title, post/page
-tagline: The awesome description
-css: # load custom css from folder /assets/css/
-js: # load custom css from folder /assets/js/
+layout: post-half # the type of layout
+title:  "2011 Welcome to Jekyll!" # Title, post/page
+tagline: "Hello world from a new Jekyll blog"
+date:   2011-11-08 22:43:35 +0100
+categories: jekyll update
+tags: [ jekyll, update ]
 keywords: # header keywods
 canonical:
-img:
-image: assets/images/shard-1-5x-3.png
+img: 1.jpg # load image from /assets/images
+image: assets/images/1.jpg # load image from /
+floating: shard-1-5x-3.png # the floating image on the top from /assets/images
+css: # load custom css from folder /assets/css/
+js: # load custom css from folder /assets/js/
+btn-link: https://github.com/jorigamy/jorigamy.github.io
 custom-head: <meta name="theme-color" content="#0067F4" /> <!-- Load custom html code on the head of the site -->
 ---
 ```
