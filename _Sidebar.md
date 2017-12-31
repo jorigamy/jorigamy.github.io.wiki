@@ -1,1 +1,1 @@
-Please remember to **share and upvote** out posts on [Steem](https://steemit.com/@antoniotrento), than **contribution are always welcome**
+Please remember to **share and upvote** the Jorigamy post on [Steem](https://steemit.com/utopian-io/@antoniotrento/dev-together-jorigamy), then **contribution are always welcome**
