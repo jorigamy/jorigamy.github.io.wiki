@@ -31,5 +31,18 @@ custom-head: <meta name="theme-color" content="#0067F4" /> <!-- Load custom html
 
 You do not have to load all the fields in the layout, the fields that you leave empty will not be loaded by the template.
 
+## Documentations
+
+1. https://v4-alpha.getbootstrap.com/
+2. https://popmotion.io/learn/get-started/
+3. https://daneden.github.io/animate.css/
+4. http://pixelcog.github.io/parallax.js/
+5. https://designrevision.com/downloads/shards/
+6. http://fontawesome.io/
+
+## Under construction 🏗 
+
+Do you want to collaborate on this open source project? Let's hear from us we have many tasks to share
+
 [![Previsious](https://img.shields.io/badge/Previsious-%3C%20Page-brightgreen.svg?style=flat-square)](https://github.com/jorigamy/jorigamy.github.io/wiki/2---Installation)
 [![Next](https://img.shields.io/badge/Next-Page%20%3E-brightgreen.svg?style=flat-square)](https://github.com/jorigamy/jorigamy.github.io/wiki/4---Index-layout)
