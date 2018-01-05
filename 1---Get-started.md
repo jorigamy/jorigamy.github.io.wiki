@@ -9,6 +9,6 @@ Jekyll allows you to create a **website with excellent performance and with mini
 To better understand **how to write in markdown** read [this pdf file](https://jorigamy.github.io/markdown-cheatsheet-online.pdf)
 
 [![Previsious](https://img.shields.io/badge/Previsious-%3C%20Page-brightgreen.svg?style=flat-square)](https://github.com/jorigamy/jorigamy.github.io/wiki/)
-[![Next](https://img.shields.io/badge/Next-Page%20%3E-brightgreen.svg?style=flat-square)](https://github.com/jorigamy/jorigamy.github.io/wiki/Installation)
+[![Next](https://img.shields.io/badge/Next-Page%20%3E-brightgreen.svg?style=flat-square)](https://github.com/jorigamy/jorigamy.github.io/wiki/2---Get-started)
 
 
