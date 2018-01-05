@@ -1,0 +1,1 @@
+Describe classic page layout and limitation about html gerarchy
