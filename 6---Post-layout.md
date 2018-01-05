@@ -1,6 +1,6 @@
 Post layout explanation
 
-## Under construction 🏗. 
+## Under construction 🏗. 
 
 Do you want to collaborate on this open source project? Let's hear from us we have many tasks to share
 
