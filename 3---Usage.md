@@ -32,6 +32,7 @@ custom-head: <meta name="theme-color" content="#0067F4" /> <!-- Load custom html
 You do not have to load all the fields in the layout, the fields that you leave empty will not be loaded by the template.
 
 ## Documentations
+All the links to the documentation of the tools introduced in jorigamy, from the framework to the libraries for animations
 
 1. https://v4-alpha.getbootstrap.com/
 2. https://popmotion.io/learn/get-started/
