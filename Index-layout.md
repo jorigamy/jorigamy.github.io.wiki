@@ -1,0 +1,1 @@
+Descriprion about index layout say that is usefull to create landing pages bescause have a free start in html gerarchy
