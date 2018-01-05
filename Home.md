@@ -6,4 +6,4 @@ Thanks to [Antonio Trento](https://linkedin.com/in/antoniotrento) for the implem
 
 This is the doc of the jekyll theme and if you like you'll can read about the css from the [Shards documentation](https://designrevision.com/docs/shards/)
 
-[![Next](https://img.shields.io/badge/Next-Page%20%3E-brightgreen.svg?style=flat-square)](https://github.com/jorigamy/jorigamy.github.io/wiki/Get-started)
+[![Next](https://img.shields.io/badge/Next-Page%20%3E-brightgreen.svg?style=flat-square)](https://github.com/jorigamy/jorigamy.github.io/wiki/1---Get-started)
