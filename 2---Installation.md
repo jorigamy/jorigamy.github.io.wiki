@@ -1,6 +1,6 @@
 ## Host on Github Pages
 
-[Github pages](https://pages.github.com/) offer the possibility to host your project.
+[Github pages](https://pages.github.com/) offer the possibility to host your project feel free to [use this guide](https://jorigamy.github.io/start.html) or if you are confident with Jekyll and Github read below ⬇️.
 
 I usually use [organization](https://github.com/blog/674-introducing-organizations) to do that, but you can host on your repository area by rename it into `github_username.github.io` and get hosted for your user name site.
 
